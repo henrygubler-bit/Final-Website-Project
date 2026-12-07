@@ -6,7 +6,7 @@ html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); background: var(--paper); font: 17px/1.7 'DM Sans', sans-serif; }
 a { color: #8a3d28; text-underline-offset: 3px; }
 a:hover { color: #542719; }
-.hero { min-height: 560px; position: relative; display: flex; align-items: center; padding: 70px max(8vw, 24px); color: #f8f4e9; background: linear-gradient(90deg, rgba(19,31,29,.96), rgba(19,31,29,.66)), url('../assets/img/Nature.png') center 48%/cover; }
+.hero { background: linear-gradient(110deg, #173a2e, #527a58); }
 .hero-inner { position: relative; z-index: 1; max-width: 800px; }
 .eyebrow, .hero-mark, .note-number { font: 500 12px/1.5 'DM Mono', monospace; letter-spacing: .13em; }
 .eyebrow { color: var(--rust); margin: 0 0 16px; }
